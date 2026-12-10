@@ -1,0 +1,21 @@
+image,image_path,true_label,predicted_label,correct,confidence,focus_area,heat_in_skull_band,heat_on_dark_background,heat_in_centre,note
+Te-gl_0203.jpg,Gradcam_results/glioma/Te-gl_0203_overlay.png,glioma,glioma,True,1.0,tumour region,0.013,0.125,0.768,heat centred on the rounded mass in the upper left hemisphere
+Te-gl_0266.jpg,Gradcam_results/glioma/Te-gl_0266_overlay.png,glioma,glioma,True,0.5866,tumour region,0.04,0.123,0.622,"small round mass top centre, heat sits on it"
+Te-gl_0152.jpg,Gradcam_results/glioma/Te-gl_0152_overlay.png,glioma,glioma,True,0.9506,tumour region,0.049,0.224,0.5,"mass upper left, heat on it with some spread into surrounding tissue"
+Te-glTr_0009.jpg,Gradcam_results/glioma/Te-glTr_0009_overlay.png,glioma,glioma,True,1.0,non-specific brain,0.022,0.187,0.636,"broad heat across the hemisphere, no focal point"
+Te-gl_0233.jpg,Gradcam_results/glioma/Te-gl_0233_overlay.png,glioma,glioma,True,0.9924,tumour region,0.004,0.179,0.709,"small mass upper right, heat sits on it"
+Te-me_0077.jpg,Gradcam_results/meningioma/Te-me_0077_overlay.png,meningioma,meningioma,True,1.0,tumour region,0.123,0.136,0.398,"anterior mass, heat concentrated on it"
+Te-me_0071.jpg,Gradcam_results/meningioma/Te-me_0071_overlay.png,meningioma,meningioma,True,0.9942,tumour region + skull edge,0.169,0.116,0.4,two hot spots on the mass plus a rim along the skull
+Te-me_0213.jpg,Gradcam_results/meningioma/Te-me_0213_overlay.png,meningioma,meningioma,True,1.0,tumour region,0.085,0.181,0.499,"frontal mass, heat concentrated on it"
+Te-me_0192.jpg,Gradcam_results/meningioma/Te-me_0192_overlay.png,meningioma,meningioma,True,0.7932,tumour region + skull edge,0.123,0.326,0.446,"mass highlighted, with a band of heat at the right edge"
+Te-me_0133.jpg,Gradcam_results/meningioma/Te-me_0133_overlay.png,meningioma,meningioma,True,1.0,tumour region,0.018,0.2,0.692,"mass near the ventricle, heat on it"
+Te-no_0197.jpg,Gradcam_results/notumor/Te-no_0197_overlay.png,notumor,notumor,True,1.0,non-specific brain,0.068,0.234,0.532,"broad parenchymal heat, no lesion present"
+Te-no_0244.jpg,Gradcam_results/notumor/Te-no_0244_overlay.png,notumor,notumor,True,0.9998,non-specific brain,0.065,0.108,0.603,"broad parenchymal heat, no lesion present"
+Te-no_0398.jpg,Gradcam_results/notumor/Te-no_0398_overlay.png,notumor,notumor,True,1.0,non-specific brain + skull edge,0.142,0.22,0.429,broad heat with a light ring at the skull
+Te-no_0178.jpg,Gradcam_results/notumor/Te-no_0178_overlay.png,notumor,notumor,True,0.9994,non-specific brain,0.06,0.227,0.555,"broad parenchymal heat, no lesion present"
+Te-no_0051.jpg,Gradcam_results/notumor/Te-no_0051_overlay.png,notumor,notumor,True,0.998,non-specific brain,0.082,0.128,0.545,"broad parenchymal heat, no lesion present"
+Te-piTr_0002.jpg,Gradcam_results/pituitary/Te-piTr_0002_overlay.png,pituitary,pituitary,True,0.8516,tumour region,0.116,0.336,0.555,heat on the sellar/suprasellar region
+Te-pi_0106.jpg,Gradcam_results/pituitary/Te-pi_0106_overlay.png,pituitary,pituitary,True,0.9849,tumour region,0.103,0.292,0.485,heat on the sellar region
+Te-pi_0275.jpg,Gradcam_results/pituitary/Te-pi_0275_overlay.png,pituitary,pituitary,True,0.9999,non-specific brain + skull edge,0.206,0.169,0.37,broad central heat reaching the skull base
+Te-pi_0251.jpg,Gradcam_results/pituitary/Te-pi_0251_overlay.png,pituitary,pituitary,True,0.9622,skull edge,0.342,0.286,0.194,"most heat along the skull base and edge, little on the lesion"
+Te-pi_0137.jpg,Gradcam_results/pituitary/Te-pi_0137_overlay.png,pituitary,pituitary,True,0.9905,skull edge,0.26,0.178,0.264,heat concentrated on the skull edge and neck region
