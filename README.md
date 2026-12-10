@@ -99,17 +99,17 @@ The Grad-CAM review covers 20 test images, five from each class. Attention settl
 
 **Example explanation of model prediction using Grad-CAM:**
 
-<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/8da1b47e-419f-46f6-9014-c5536316aced" />
+<img width="500" height="300" alt="4_20261210_153642_0000" src="https://github.com/user-attachments/assets/236ff13d-7db6-4400-a0a9-c6a23ef96ee6" />
 
 - Model correctly detected **Glioma**; but Grad-CAM focuses on **skull edges.**
   
 
-<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/53762e76-4582-441a-907a-81cb59609d76" />
+<img width="500" height="300" alt="5_20261210_153643_0001" src="https://github.com/user-attachments/assets/d48fca52-96fe-457f-b179-b44a1b5b4312" />
 
 - Model **misclassified** pituitary as meningioma; focus almost to tumor and it's surrounding tissues.
   
 
-<img width="500" height="300" alt="Image" src="https://github.com/user-attachments/assets/194746b7-82e8-45d8-82bd-d54d3f1130f2" />  
+<img width="500" height="300" alt="6_20261210_153643_0002" src="https://github.com/user-attachments/assets/6506229a-2c33-47af-b954-03c29f894b3b" />
 
 - Model **misclassified** Glioma as meningioma; focus drifted to the **background.**
 
