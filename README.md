@@ -34,8 +34,8 @@ This helps reveal whether high accuracy reflects real understanding or just stat
 2. Improve performance and robustness through preprocessing, handling class imbalance, and model architecture improvements.
 3. Use **Grad-CAM** to visualize the model’s attention during predictions.
 4. Compare correct vs. incorrect predictions to understand model failure modes.
-5. Identify cases where the model focuses on irrelevant regions (skull, edges, other artifacts).
-6. Highlight why deep learning accuracy can be misleading in medical imaging tasks.
+5. Look at where the model's attention actually lands, and note the cases where it drifts to the skull edge or the background.
+6. Show why accuracy on its own is not enough to judge a model in medical imaging.
 
 ---
 
@@ -60,6 +60,14 @@ This helps reveal whether high accuracy reflects real understanding or just stat
 6. **Interpretation & Insights**
     - Analyze cases where the model performs well but for the wrong reasons.
     - Highlight why such models are unreliable for clinical deployment.
+
+---
+
+## Results so far
+
+EfficientNet-B0 reaches **96.80%** test accuracy on the held-out Kaggle split (1,311 images), with per-class F1 of 0.950 for glioma, 0.935 for meningioma, 0.999 for no tumor and 0.977 for pituitary.
+
+The Grad-CAM review covers 20 test images, five from each class. Attention settled on the lesion in most glioma and meningioma cases. The no-tumor images spread across brain tissue with no focal point, which is what you would expect when there is no lesion, and the pituitary class showed the weakest localisation, drifting into the skull base and the neck in three of five cases.
 
 ---
 
@@ -112,7 +120,6 @@ This helps reveal whether high accuracy reflects real understanding or just stat
 - Test additional explainability tools (Integrated Gradients, SHAP).
 - Investigate training changes (segmentation-guided models, tumor masks).
 - Explore clinically grounded evaluation metrics.
-- Build a small report or paper summarizing findings.  
 
 ---
 
